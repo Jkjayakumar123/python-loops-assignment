@@ -5,8 +5,18 @@
 print("===== Task 1: Find Maximum and Minimum =====")
 temperatures = [28, 32, 35, 29, 31, 27, 30]
 # Write your code here
+#easiest:
 max_temp=max(temperatures)
 min_temp=min(temperatures)
+#Traditional:
+# Initialize max and min with first element
+#max_temp = temperatures[0]
+#min_temp = temperatures[0]
+#for temp in temperatures:
+#    if temp > max_temp:
+#        max_temp = temp
+#    if temp < min_temp:
+#        min_temp = temp
 print(f"Highest Temperature:{max_temp}°C")
 print(f"Lowest Temperature:{min_temp}°C")
 
